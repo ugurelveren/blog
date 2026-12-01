@@ -8,8 +8,12 @@ tags: ["Fiction", "Non-fiction", "Self-help", "Classics", "Parenting", "Sleep"]
 
 | Book Title                                            | Author                     | Genre                   | Start Date  | End Date   |
 |-------------------------------------------------------|----------------------------|-------------------------|-------------|------------|
-| Getting High: The Annapurna Circuit in Nepal | `Bill Walker` | Travel/Non-Fiction | 2026-11-02 | In-Progress |
-| Little Princes: One Man's Promise to Bring Home the Lost Children of Nepal | `Conor Grennan` | Memoir/Non-Fiction | 2026-11-06 | In-Progress |
+| Liberalism and Its Discontents | `Francis Fukuyama` | Politics/Political Science/Non-Fiction | 2026-12-01 | In-Progress |
+| What Happened to Liberal Democracy? | `Daron Acemoglu` | Politics/Economics/Non-Fiction | 2026-11-24 | 2026-11-30 |
+| If Cats Disappeared from the World | `Genki Kawamura` | Fiction/Contemporary | 2026-11-20 | 2026-11-23 |
+| The Coming Wave (audio) | `Mustafa Suleyman` | Technology/AI/Non-Fiction | 2026-11-18 | In-Progress |
+| Getting High: The Annapurna Circuit in Nepal | `Bill Walker` | Travel/Non-Fiction | 2026-11-02 | 2026-11-19 |
+| Little Princes: One Man's Promise to Bring Home the Lost Children of Nepal | `Conor Grennan` | Memoir/Non-Fiction | 2026-11-06 | 2026-11-18 |
 | The Absent Father Effect on Daughters (audio) | `Susan E. Schwartz` | Psychology/Non-Fiction | 2026-10-29 | 2026-11-06 |
 | Trash!: A Garbageman's Story (audio) | `Simon Paré-Poupart` | Memoir | 2026-10-27 | 2026-10-29 |
 | The Sultan of the Elephants and the Red-Bearded Lame Ant | `Yaşar Kemal` | Fiction/Classic | 2026-10-22 | In-Progress |
